@@ -1,0 +1,1 @@
+1. Meet twice a week at least. 
