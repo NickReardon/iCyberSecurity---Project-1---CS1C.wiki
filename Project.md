@@ -19,23 +19,45 @@ Second checkpoint – October 7th
 Final checkpoint – October 21nd or October 23th  
 
 The iCyberSecurity on-line pamphlet must:
+
 ⦁	Provide a help option to explain how to operate your program
+
 ⦁	Contain a sales pitch that includes key selling points of iCyberSecurity Inc keeping the target market in mind.
+
 ⦁	Identify a list of environments (Windows, network devices, LINUX, etc.) that are supported  
+
 ⦁	Provide a one paragraph – concept of operations (what iCyberSecurity Inc. does and how it does it)  
+
 ⦁	Provide at least three service options along with corresponding prices 
+
 ⦁	Provide a logistics or maintenance plan with pricing   
+
 ⦁	Provide a guarantee policy  
+
 ⦁	Provide satisfied customer testimonials (solicit for additional testimonials).  The testimonials should be persistent between executions.
+
 ⦁	Provide “contact us” methods
-⦁	Your program should read from a customer file that keeps track of which companies have already received the pamphlet.  There is a corresponding customer rating (very interested, somewhat interested, not interested, never call again).  Some customers are considered key while other customers are considered “nice to have”.   Customer names must be unique.
+
+⦁	Your program should read from a customer file that keeps track of which companies have already received the pamphlet.  There is a corresponding customer rating (very interested, somewhat interested, not interested, never call again)
+
+.  Some customers are considered key while other customers are considered “nice to have”.   Customer names must be unique.
+
 ⦁	Your program should be able to update the customer list (change customer rating, the “key” field, address, etc.) (administrator only)
+
 ⦁	Your program should be able to add and delete customers. (administrator only)
+
 ⦁	A perspective customer can request a copy of the pamphlet.
+
 ⦁	The customer list should be persistent between executions.
+
 ⦁	A customer should have the ability to order one or more products.
+
 ⦁	Customers should not have the ability to view/print the customer list. (administrator only)
+
 ⦁	After a pamphlet is sent to a perspective customer, the customer list should reflect the fact that the pamphlet was sent.
+
 ⦁	Produce a customer listing sorted by customer name. (administrator only)
+
 ⦁	Produce a customer listing sorted by customer name containing only the “key” customers. (administrator only)
+
 ⦁	Produce a customer listing sorted by customer name and their corresponding products they ordered with the associated costs. (administrator only)
