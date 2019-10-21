@@ -1,4 +1,4 @@
-1. Meet twice a week in person at a specific time and place.
+1. Meet twice a week either in person or in an online group call at agreed upon times.
 2. Try to always be on time.
 3. Everyone must attend all meetings. 
 4. All code must be DOXYGEN.
